@@ -19,6 +19,7 @@
 | 体位 | 仰臥位（牽引台） |
 | 透視 | Cアーム（正面・軸位） |
 | 特記 | 整復体位が手術成否を決める。内転・内旋・屈曲の意義を理解すること |
+| 作成日 | 2026-06-26 |
 
 ---
 
@@ -103,6 +104,48 @@
 透視でAP像・軸位像を確認し、整復位を維持する。
 
 > **注意:** 整復不十分のままネイル挿入すると、遠位でのアライメント不良・骨折部の転位固定の原因となる。透視で正面・軸位の両方で整復を確認してから次へ進む。
+
+---
+
+#### 髄外型整復が必要な場面と前方エレベーター法（古郡先生スタイル）
+
+**適応（以下がそろったとき）：**
+
+- 側面像で近位骨片が前方・屈曲している（anterior beak 形成）
+- 骨幹部が後方に落ちている
+- 前方皮質で近位骨片が骨幹部内に入り込む → 髄内型（intramedullary pattern）になりそう
+
+**目的：** 近位骨片または骨幹部前方皮質をてこにして、近位骨片を骨幹部の外側・前方に乗せ、**髄外型（positive cortical support）** を得る[^6][^7]。
+
+---
+
+**皮切位置の決め方（古郡先生ランドマーク）：**
+
+体表ランドマークとして、**ASISから下ろした垂線**と**恥骨結合から外側へ引いた垂線の交点**を目安とする。
+この交点は概ね大腿近位前方・小転子高位に相当する。
+
+ただしこれはあくまで**大まかな体表目安**であり、**最終的な皮切位置は透視側面像で近位骨片の anterior beak（前方皮質）を確認してから決定する。**
+
+**皮切（実際の目安）：**
+- **大転子直下〜小転子高位の大腿近位前外側**に**2〜3 cm**の小皮切
+- TFLの外側縁〜外側広筋前縁あたりから進入し、大腿骨前面へ
+
+---
+
+**エレベーター操作：**
+
+1. **側面像**で近位骨片の**anterior beak（前方皮質）を確認**する
+2. 上記の皮切からエレバを入れ、**大腿骨前面に沿って滑らせる**ように骨表面へ到達する
+3. エレバ先端を**anterior beak 上に置く**
+4. てこの原理で近位骨片を**外側・後方に押して**骨幹部の外側に乗せる
+   - または骨幹部前方皮質をてこにして骨幹部を前方・外側へ持ち上げる
+5. AP・**側面像**の両方で **anterior cortex の位置関係**を確認する
+
+> **重要な注意点：**
+> - 骨に垂直に突き刺すのではなく、**骨表面を触って前方皮質上を滑らせる**
+> - 深く内側へ入れすぎると**大腿神経血管束（大腿動静脈・大腿神経）方向**となり危険
+> - **整復確認は側面像が必須**：AP像だけでは anterior cortical support の評価は不十分
+> - 髄外型（positive medial/anterior cortical support）は不安定転子部骨折での過剰telescoping・内反を防ぐうえで有利[^6][^7]
 
 ---
 
@@ -299,6 +342,10 @@
 
 7. **骨粗鬆症例でのコンプレッション過剰** — 骨質が脆弱な場合に過剰なコンプレッション（>15 mm）をかけると骨頭の内反陥没の原因となる。最大15 mmを上限とする。
 
+8. **髄内型整復のまま固定** — 側面像で anterior beak が骨幹部に陥入した髄内型（intramedullary pattern）のまま固定すると telescoping・内反変形が生じやすい。前方エレベーター法で positive cortical support を得てから固定する。AP像だけでの整復確認では anterior cortex の関係を評価できない[^6][^7]。
+
+9. **前方エレベーター操作での血管損傷** — エレバを内側深部へ入れすぎると大腿動静脈・大腿神経方向となり危険。骨表面に沿って前方皮質上を滑らせることが原則。
+
 ---
 
 ## カンファレンス用まとめ
@@ -324,3 +371,7 @@
 [^4]: Müller ME, Nazarian S, Koch P, Schatzker J. The Comprehensive Classification of Fractures of Long Bones. Berlin: Springer; 1990.
 
 [^5]: Haidukewych GJ. Intertrochanteric fractures: ten tips to improve results. J Bone Joint Surg Am. 2009;91(3):712-719. PMID: 19255235
+
+[^6]: Zhang W, et al. Fracture reduction with positive medial cortical support: a key element in stability reconstruction for the unstable pertrochanteric hip fractures. Arch Orthop Trauma Surg. 2015;135(6):811-818. PMID: 25860816. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4436685/
+
+[^7]: Nakarmi S, et al. Anteromedial Cortical Support in Reduction of Trochanteric Hip Fractures: From Definition to Application. J Orthop Trauma. 2024. PMID: 38683886. https://pubmed.ncbi.nlm.nih.gov/38683886/

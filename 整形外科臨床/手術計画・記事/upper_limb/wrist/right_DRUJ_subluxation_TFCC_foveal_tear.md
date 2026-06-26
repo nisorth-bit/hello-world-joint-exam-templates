@@ -4,6 +4,8 @@
 
 ## サマリー
 
+**作成日：** 2026-06-01
+
 診断は右TFCC foveal tearを背景とした症候性DRUJ不安定性・右DRUJ亜脱臼・DRUJ関節症疑いである。受傷後約3か月経過し保存的経過で改善乏しく手術適応と判断する。当施設ではTFCC foveal repairが困難であり、DRUJ関節症変化・整復保持困難な症候性DRUJ不安定性に対して初回からSauvé-Kapandji（S-K）法を選択する。**術前の最重要事項は不全型Essex-Lopresti損傷の除外**であり、IOM central band完全損傷・橈骨頭/頚部不顕性損傷・ulnar varianceの経時的plus化を術前MRIで確認する。これらがある場合はS-K単独では前腕縦方向不安定性の解決に不十分となり術式変更が必要である。
 
 手術は仰臥位・上腕ターニケット下で行う。尺骨頭背側に逆V字切開を置き、第5伸筋区画を展開してDRUJに到達する。前腕回内位で尺骨頭の関節軟骨・軟骨下骨を除去し、次いでsigmoid notchの軟骨も除去してDRUJ固定部を作製する。Ulnar varianceが正常（左右同等）であるため、尺骨頸部レベルでosteotomyを行い**5 mmの骨片を切除**して偽関節部を作製する。Osteotomyは可能な限りunar head近傍に置き、pronator quadratus・IOM・ECU腱の動的安定機構を温存する。切除骨片はarthrodesis部への自家骨移植に使用する。DRUJ固定にはmalleolar lag screw（または3.5 mm cannulated screw）を1〜2本使用し、尺骨頭をsigmoid notchより約2 mm短い位置に合わせてulnocarpal impingement予防を図る。偽関節部近位の尺骨断端安定化にはECU腱の半split tenodesis（または筋膜縫着）を行う。術後は前腕中間位シーネ固定4〜6週とする。

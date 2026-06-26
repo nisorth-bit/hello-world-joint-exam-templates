@@ -4,6 +4,8 @@
 
 ## サマリー
 
+**作成日：** 2026-05-02
+
 右膝蓋骨下極骨折（AO/OTA 34-C1.3）に対し、観血的整復固定術を行う。下極骨片に粉砕を伴うため通常のtension band wiringでは把持困難であり、膝蓋腱付着部・soft tissue sleeveを温存しつつ膝蓋腱を膝蓋骨本体へ縫着再建する方針とする。主固定はArthrex 1.3 mm Tape（AR-7511）2-strandを膝蓋腱内外側にKrackow様縫合し、膝蓋骨本体の3本のtransosseous tunnelを通して近位へ引き上げ固定する。補強としてネスプロンテープ3 mmを膝蓋骨周囲締結として追加する（protective augmentation）。膝屈曲20〜30°で健側30°側面像と比較しながら膝蓋骨高位を調整し、patella baja予防に注意する。
 
 ---

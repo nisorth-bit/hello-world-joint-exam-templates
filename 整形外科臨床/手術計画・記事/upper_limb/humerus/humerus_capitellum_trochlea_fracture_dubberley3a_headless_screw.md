@@ -22,6 +22,7 @@
 | 体位 | 側臥位（患肢前方），tourniquet 使用 |
 | 麻酔 | 全身麻酔 or 伝達麻酔 |
 | 特記 | 骨質不良・骨片菲薄時は dorsolateral plate 追加を準備；**Zimmer Bone Osteotomy Pin（仮固定ピン）を予備として準備**（使用せず） |
+| 作成日 | 2026-06-16 |
 
 ---
 
