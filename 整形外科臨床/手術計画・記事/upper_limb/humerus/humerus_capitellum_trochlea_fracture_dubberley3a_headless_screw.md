@@ -17,12 +17,11 @@
 | 骨片構成 | 2骨片（小頭骨片＋lateral trochlear ridge骨片）、後方粉砕なし |
 | 術式 | ORIF — AP方向 Headless Compression Screw 固定 |
 | アプローチ | Kaplan approach（Anterolateral approach） |
-| インプラント | Headless Compression Screw（DTJ類似品）× **3本**（径 3.0–3.5 mm、小頭固定）；**滑車骨片は切除** |
+| インプラント | Headless Compression Screw（DTJ類似品）× 2–3本（径 3.0–3.5 mm） |
 | 一時固定 | 1.2 mm K-wire（ジョイスティック兼仮固定）× 2–3本 |
 | 体位 | 側臥位（患肢前方），tourniquet 使用 |
 | 麻酔 | 全身麻酔 or 伝達麻酔 |
-| 特記 | 骨質不良・骨片菲薄時は dorsolateral plate 追加を準備；**Zimmer Bone Osteotomy Pin（仮固定ピン）を予備として準備**（使用せず） |
-| 作成日 | 2026-06-16 |
+| 特記 | 骨質不良・骨片菲薄時は dorsolateral plate 追加を準備 |
 
 ---
 
@@ -66,7 +65,7 @@
 | Herbert Screw（3.5 mm） | 古典的headless screw、やや把持力弱 | 代替可 |
 | 小径キャニュレイテッドスクリュー（3.5 mm 半ネジ） | 頭部が関節面に突出する可能性 | 避ける |
 | Dorsolateral Locking Plate | 骨片が薄い・骨質不良・回旋不安定残存時に追加 | Bail-out option |
-| 切除術（fragment excision） | 骨片小さく固定不能時のみ | **本症例で滑車骨片に実施**（直視下で固定困難と判断し切除） |
+| 切除術（fragment excision） | 骨片小さく固定不能時のみ | 本症例では非適応（2骨片とも整復固定を目指す） |
 
 ---
 
@@ -122,16 +121,14 @@
 
 ---
 
-### Step 2 アプローチ（Kaplan 準拠 / 上腕骨側展開）
+### Step 2 アプローチ（Kaplan / Anterolateral Approach）
 
 1. 皮切：外側上顆から橈骨頭前方を通る弧状切開（約5–7 cm）
 2. **Kaplan interval**：長橈側手根伸筋（ECRL：外側上顆稜起始）と総指伸筋（EDC：外側上顆起始）の間を展開
    - ECRLは外側上顆より近位の外側上顆稜に起始するため、Kaplan intervalは他のintervalより前外側かつ近位から展開できる
    - 前腕を**最大回内位**に保ち、後骨間神経（PIN）を前方へ移動させて保護
-3. 関節包切開：小頭〜外側上顆前方の関節包を縦切開
-4. 視野確保：小頭前面、lateral trochlear ridge
-
-> **本症例の実際：** Kaplanアプローチに準じて展開したが、骨折は**上腕骨側（小頭・滑車）**であり、上腕骨遠位部の展開だけで両骨片への操作が完結した。橈骨頭・輪状靱帯は術野内で視認したが、橈骨側の展開は不要であり行わなかった。Kaplanの本来の遠位展開（橈骨頭前方〜回外筋）は省略できる。
+3. 関節包切開：小頭〜橈骨頭前方の関節包を縦切開
+4. 視野確保：小頭前面、lateral trochlear ridge、橈骨頭前面
 
 > **Pitfall：** LUCLを後方へ損傷しないよう、関節包切開ラインは前方寄りに。後外側回旋不安定性（PLRI）を術後に生じさせないための最重要ポイント。
 
@@ -146,41 +143,36 @@
 
 ---
 
-### Step 4 整復・骨片評価
+### Step 4 整復
 
 1. **小頭骨片**：1.6 mm K-wireをジョイスティックとして骨片前面に刺入し、anatomical position（小頭dome）に整復
-2. 整復後、1.2 mm K-wire × 1–2本で小頭を仮固定（対側関節面への突出に注意）
-3. 透視＋直視で確認：関節面段差 < 1 mm
-4. **滑車骨片の評価**：直視下で骨片サイズ・骨質・固定可能性を評価
-   - **本症例では固定困難と判断し、滑車骨片を切除**
-   - 切除後、尺骨 trochlear notch との適合性を屈伸で確認
+2. **滑車骨片**：同様に1.6 mm K-wire で操作、lateral trochlear ridgeを尺骨の対応溝に合わせて整復
+3. 整復後、1.2 mm K-wire × 2本で仮固定（対側関節面への突出に注意）
+4. 透視＋直視で確認：関節面段差 < 1 mm
 
-> **注意：** Type 3Aの滑車骨片は lateral trochlear ridge 主体で薄く脆弱なことが多い。固定を試みて割れが生じる前に切除を決断する。小さな骨片切除後も尺骨との適合が保たれる場合は機能的に許容される [^5]。
+> **注意：** 小頭と滑車の骨片が独立（Type 3A）なので、小頭を先に整復して仮固定し、次に滑車を整復する2段階整復が推奨される。
 
 ---
 
 ### Step 5 本固定（AP方向 Headless Compression Screw）
 
-**スクリュー配置設計（実施内容）：**
+**スクリュー配置設計：**
 
 | 骨片 | スクリュー径 | 本数 | 挿入方向 | ポイント |
 |---|---|---|---|---|
-| **小頭骨片** | 3.0–3.5 mm | **3本**（上下divergent＋中間1本） | 前方→後方（AP） | Dome前面から挿入、後方皮質手前で止める |
-| 滑車外側骨片 | — | **切除** | — | 直視下で固定困難と判断し切除 |
-
-> **3本構成の根拠：** 2本divergentに加え中間スクリューを追加することで小頭骨片の回旋安定性がさらに向上する。小頭は関節面が広いため3本挿入可能な場合は積極的に行う [^3]。
+| 小頭骨片 | 3.0–3.5 mm | 2本（上下divergent） | 前方→後方（AP） | Dome前面から挿入、後方皮質手前で止める |
+| 滑車外側骨片 | 3.0 mm | 1–2本 | AP or やや斜め | Lateral trochlear ridge前面から挿入 |
 
 **手順：**
 
 1. 小頭骨片前面にドリルガイド位置決め（小頭dome中央部）
 2. 1.0 mm ガイドピン刺入 → C-arm で軌道確認（AP・Lateral）
 3. 専用ドリルで掘削 → スクリュー長測定（後方皮質に到達しない長さ）
-4. Headless Compression Screw挿入、頭部を関節軟骨面下に埋没（1本目：中央）
-5. 2本目：やや上（近位）方向にdivergent
-6. 3本目：やや下（遠位）方向にdivergent（計3本で回旋固定）
-7. **滑車骨片は切除**：骨膜ごとrongeurで除去、創内洗浄
+4. Headless Compression Screw挿入、頭部を関節軟骨面下に埋没
+5. 2本目：上下方向にdivergentに刺入（回旋固定）
+6. 同様に滑車骨片をAP方向でスクリュー固定
 
-> **注意：** スクリューは必ず後方皮質を穿通しないこと（後方突出すると肘屈曲時に尺骨とimpingementを生じる）。透視側面でスクリュー先端位置を必ず確認。3本挿入時はスクリュー間の最小距離（>3 mm）を保ち骨片の割れを防ぐ。
+> **注意：** スクリューは必ず後方皮質を穿通しないこと（後方突出すると肘屈曲時に尺骨と衝突）。透視側面でスクリュー先端位置を必ず確認。
 
 ---
 
@@ -239,8 +231,8 @@
 2. **LUCL損傷によるPLRI**：関節包切開が後方に及ぶと外側尺側側副靱帯を損傷し、術後に後外側回旋不安定性を生じる [^2]
 3. **スクリュー後方突出**：AP方向screwが後方皮質を穿通すると肘屈曲時に尺骨とimpingementを生じ疼痛・可動域制限の原因となる [^3]
 4. **小頭AVN（無腐性骨壊死）**：小頭の血行は後方から逆行性のため、後方軟部組織の過度な剥離でAVNリスクが上昇する [^4]
-5. **Type 3A滑車骨片の固定判断**：滑車骨片を整復固定しようとして骨片が割れる前に、直視下で骨質・サイズを評価し切除を決断する。**本症例では切除を選択**し、尺骨との適合は屈伸確認で許容された [^5]
-6. **滑車切除後のulnar適合確認漏れ**：骨片切除後も必ず屈伸運動でulnar trochlear notchとの噛み合わせを直視確認する。lateral trochlear ridgeが欠損しても内側trochleaが保たれていれば安定性は維持される [^5]
+5. **Type 3A骨片の整復順序誤り**：小頭と滑車骨片を同時に操作すると互いに干渉する。**小頭を先に整復して仮固定**してから滑車骨片を整復する [^3]
+6. **滑車溝の不適合**：滑車外側部の段差は透視では見えにくい。必ず直視下でulnar trochlear notchとの噛み合わせを屈伸しながら確認する [^5]
 
 ---
 
@@ -248,7 +240,7 @@
 
 | リソース | 内容 | URL |
 |---|---|---|
-| AO Surgery Reference | Kocher approach 詳細図解（ステップ別） | https://surgeryreference.aofoundation.org/orthopedic-trauma/adult-trauma/distal-humerus/approach/lateral-approach-to-the-elbow |
+| AO Surgery Reference | Kocher approach 詳細図解（ステップ別） | https://surgeryreference.aofoundation.org/orthopedic-trauma/pediatric-trauma/forearm-shaft/approach/lateral-kocher-approach-to-the-proximal-radius |
 | OrthoBullets | Lateral elbow approach（Kocher） anatomy & steps | https://www.orthobullets.com/approaches/1005/lateral-elbow-approach |
 | Wheeless' Textbook | Kocher approach 原典解説 | https://www.wheelessonline.com/approaches/kocher-approach-to-the-elbow/ |
 | WebSurg / GIBLIB | 肘関節外側アプローチ手術動画 | 検索ワード: "Kocher approach elbow ORIF capitellum" |
@@ -268,13 +260,13 @@
 
 ## カンファレンス用まとめ
 
-本症例は上腕骨遠位部の前方coronal shear fractureで、小頭骨片と滑車外側部骨片が独立したDubberley Type 3Aである。Kaplan/anterolateral approachにて展開し、**小頭骨片はAP方向headless compression screw 3本**（3.0–3.5 mm, DTJ類似、上下divergent＋中間）で固定した。**滑車外側骨片は直視下で固定困難と判断し切除**、屈伸確認でunar trochlear notchとの適合を確認した。ZimmerボーンオステオトミーPinを予備器材として準備したが使用しなかった。後方皮質を穿通しないスクリュー長選択・3本間距離の確保・PLRI確認が術中の重要ポイントであった。
+本症例は上腕骨遠位部の前方coronal shear fractureで、小頭骨片と滑車外側部骨片（lateral trochlear ridge程度）が独立したDubberley Type 3Aである。後方粉砕はなく、外側〜前外側の視野で両骨片に到達可能と判断し、Kaplan/anterolateral approachを選択した。整復はジョイスティック（1.6 mm K-wire）で小頭→滑車の順に行い、1.2 mm K-wireで仮固定後、AP方向のheadless compression screw（3.0–3.5 mm, DTJ類似）で本固定する。後方骨皮質を穿通しないスクリュー長選択と、固定後のPLRI・関節適合性確認が術中最重要ポイントである。骨質不良・骨片菲薄時にはdorsolateral plate追加を準備しておく。
 
 ---
 
 ## 紹介状用まとめ
 
-上腕骨遠位部の前方剪断骨折（coronal shear fracture, Dubberley Type 3A）に対し、外側アプローチ（Kaplan法）による観血的整復内固定術を施行しました。小頭骨片はAP方向headless compression screw 3本で固定し、滑車外側骨片は固定困難のため切除しました。屈伸・回旋で良好な関節適合性を確認しており、術後より早期可動域訓練を開始する予定です。継続リハビリテーションをお願いします。
+上腕骨遠位部の前方剪断骨折（coronal shear fracture, Dubberley Type 3A）に対し、外側アプローチ（Kaplan法）による観血的整復内固定術を施行しました。小頭骨片と滑車外側部骨片をheadless compression screw（前後方向）で固定し、良好な関節適合性を確認しています。術後より早期可動域訓練を開始する予定であり、継続リハビリテーションをお願いします。
 
 ---
 
