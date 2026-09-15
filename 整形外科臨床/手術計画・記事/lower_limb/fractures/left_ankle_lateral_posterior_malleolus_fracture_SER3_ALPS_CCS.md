@@ -63,6 +63,24 @@
 | Zimmer A.L.P.S. 4穴（11 cm） | 外果（腓骨遠位）固定 | ラテラルプレート。解剖学的形状 |
 | CCS（cannulated compression screw） | 後果固定 | 前方から後方、または後方から前方（術中判断） |
 
+### インプラント選択：A.L.P.S.＋CCS vs. Composite Plate
+
+後外側アプローチからは、腓骨と後果の両方を「Composite Plate（後外側複合プレート）」で一枚板として固定する選択肢がある。
+
+| 比較項目 | A.L.P.S.（後外側）＋ CCS | Composite Plate |
+|---|---|---|
+| インプラント数 | 2種類（プレート＋スクリュー） | 1枚（腓骨＋PM一体型） |
+| 腓骨固定原理 | ラテラルプレート（buttress） | **後方antiglide plate** |
+| PM固定方向 | AP（前→後）またはPA（後→前） | **PA直視下（後→前）、より直接的** |
+| PM骨片への把持 | CCS 1〜2本 | PM部のスクリュー群（直視下） |
+| プレート整形 | 不要（A.L.P.S.は解剖形状） | **PM-腓骨間のbendが必須（難度高）** |
+| Cotton test のタイミング | LM固定後に容易に施行可能 | **プレート設置前に施行すること** |
+| 適応の目安 | PM < 25 %・小〜中等度骨片 | PM ≥ 25 % or 骨片大きく直接固定が有利な場合。SER骨折全般にも |
+| 腓腹神経リスク | 比較的低い | 展開範囲が広くなるため若干増加 |
+| 技術難度 | 低〜中 | **中〜高（plate contouringが鍵）** |
+
+> **Composite Plateが有利な場面：** PM骨片が比較的大きく、後外側アプローチからの直視下PA固定が可能な場合。また腓骨のantiglide fixationはSER外果骨折（後方→前方の斜骨折線）に対して生体力学的に優れた固定原理であり、外果側も少ないスクリュー数で安定固定が得られる。[^6]
+
 ### 注意すべき構造
 
 | 構造 | リスク・対応 |
@@ -129,6 +147,92 @@ A.L.P.S. 4穴（11 cm）プレートが入る長さを確保する（約12〜13 
 5. AP・mortise・lateral透視で外果の整復・プレート位置・スクリュー関節貫通の有無を確認する。
 
 > **A.L.P.S. のポイント：** 後外側面にプレートを設置することで、後外側の軟部組織が薄い部位でのプレートの膨隆・皮膚刺激を軽減できる利点がある。腓骨後縁に沿ったアプローチとの親和性が高い。
+
+---
+
+### Step 4a（代替）：Composite Plate による外果＋後果一体固定
+
+A.L.P.S.＋CCSの代わりに、後外側composite plateを使用する場合の手順と要点を示す。
+
+---
+
+**① Composite Plate の特性と設置原理**
+
+- プレートは腓骨後面（antiglide部）と後果後面（PM部）の2つのセグメントから成る。
+- 腓骨部は**antiglide plate**として機能：SER骨折線は後下方→前上方に走るため、後方からのプレートが骨折部を押さえるだけで骨折面のshearが防止される。Lateral buttressより少ないスクリューで安定固定が得られる。
+- PM部のスクリューは**後方→前方（PA方向）**に直接骨片に向かって刺入する：直視下に行えるため整復を確認しながら固定できる。
+
+---
+
+**② Cotton test のタイミング（Composite Plate 使用時の注意）**
+
+> **重要：Cotton testはComposite Plate設置前に行うこと。**  
+> Composite Plateを設置すると腓骨後面が覆われ、Hookをかけるスペースが失われる。外果整復後・仮固定の段階でCotton testを先に施行し、脛腓安定性を確認してからプレートを設置する。
+
+---
+
+**③ Plate contouring（最重要コツ）**
+
+Composite Plateの最大の技術的難所は、腓骨後面とPM後面の間の段差（step）に合わせたbendを作ることである。
+
+| 解剖学的ポイント | 対応 |
+|---|---|
+| 腓骨後面と脛骨後面は同一平面ではない | プレートの腓骨-PM移行部を個別に屈曲させる必要がある |
+| PM後面は腓骨後面より内側・やや前方に位置する | 冠状面・矢状面の両方向にbendが必要なことが多い |
+| 過度なbendは骨折部に不適合な力を加える | 少しずつbendしながら骨面への当たりを確認する |
+
+**Contouring 手順：**
+1. 展開後、プレートをdry fitして腓骨部とPM部の当たりを確認する。
+2. 腓骨-PM移行部を適切な角度に**冠状面・矢状面ともにbend**する（プレートベンダー使用）。
+3. 腓骨後面にプレートの腓骨部が密着し、PM後面にPM部が平行に当たることを確認する。
+4. プレートが浮いていると骨折整復力が失われるため、bone surface への密着を最優先する。
+
+> **コツ：** 術前CTの矢状断・冠状断で腓骨後面とPM後面の角度差を計測し、必要なbend角度をあらかじめ把握しておくと術中contouring が速くなる。
+
+---
+
+**④ 展開の追加（FHL牽引）**
+
+PM部にアクセスするために、長母趾屈筋腱（FHL）を内側へ牽引する必要がある。
+
+1. 後外側展開後、FHL筋腹を同定する。
+2. FHLをpenrose等で**内側へ牽引**し、PM後面を露出する。
+3. PM骨折部の血腫・介在組織を除去し、骨折面を清潔にする。
+
+> **注意：** FHL腱鞘内に走行する腓骨動脈穿通枝の枝が存在することがある。過度な内側牽引・焼灼は避ける。
+
+---
+
+**⑤ 固定順序（PM first vs. Fibula first）**
+
+| 順序 | 特徴 | 推奨場面 |
+|---|---|---|
+| **PM first** → 腓骨 | PMを先に整復・仮固定し、次に腓骨antiglideを固定する | PM骨片が大きく、PM整復の確認が優先の場合 |
+| **Fibula first** → PM | 腓骨長・回旋をまず回復させてからPM整復へ | 腓骨短縮・回旋転位が顕著で、腓骨整復がPMに影響する場合 |
+
+一般的にはPM firstが多いが、骨折パターンと術中の整復しやすさで判断する。
+
+---
+
+**⑥ PM部スクリュー設置（PA方向）**
+
+1. PM骨折部を直視下に整復し、K-wireで仮固定する。
+2. Composite Plateを骨面に当て、PM部スクリュー孔からK-wireをPM骨片の中央〜やや近位を狙って刺入する。
+3. Lateral透視でK-wire方向（骨片を貫いているか・関節内に出ていないか）を確認する。
+4. Cannulated drillで開孔後、スクリューを設置する（通常2本）。
+5. 骨片の圧迫・整復維持を確認する。
+
+---
+
+**⑦ 腓骨部スクリュー設置（Antiglide）**
+
+Antiglide固定では骨折部を挟んで1〜2本のスクリューで足りることが多い。
+
+1. 骨折より近位のシャフト側に2〜3本のスクリューを設置する。
+2. 骨折より遠位の外果部に1〜2本設置する。
+3. 外果先端のスクリューは関節内に出ないよう向きを確認する。
+
+> **Antiglide の原理：** プレートが骨折線の「後ろ」に位置することで、荷重による骨折面のshear（近位骨片が遠位骨片の後方に押し出されること）をプレートが物理的にブロックする。Lateral buttressより生体力学的に優れ、特にSER骨折に有効とされる。[^6]
 
 ---
 
@@ -236,6 +340,12 @@ LM固定後に脛腓安定性を評価する。
 
 6. **後果骨折の過小評価（CT未撮影）：** X線のみではPM骨片のサイズ・形態・関節内stepを過小評価しやすい。術前CTで骨折型・骨片サイズを正確に把握した上で固定方針を決定する。[^2]
 
+7. **Composite Plate使用時のplate contouring不足：** 腓骨後面とPM後面の段差に合わせたbendが不十分だとプレートが浮き、antiglide効果・PM buttress効果ともに失われる。術前CTで角度差を確認し、dry fitで密着を確かめてから固定する。
+
+8. **Composite Plate使用時のCotton testのタイミング誤り：** プレート設置後にHook testを行おうとしても腓骨にhookをかけられない。Cotton testは必ずComposite Plate設置前（外果仮固定の段階）に行う。
+
+9. **腓骨筋腱の取り込み（Composite Plate）：** プレートを腓骨後面に設置する際、腓骨筋腱がプレートと腓骨の間に挟まるリスクがある。プレート設置時に腱を明確に後方へ排除し、スクリュー締め込み前に腱の位置を確認する。
+
 ---
 
 ## カンファレンス用まとめ
@@ -261,3 +371,5 @@ LM固定後に脛腓安定性を評価する。
 [^4]: Weber M, Burmeister H, Flueckiger G, Krause FG. The use of weightbearing radiographs to assess the stability of supination-external rotation fractures of the ankle. Arch Orthop Trauma Surg. 2010 May;130(5):693-8. PMID: 19669783. https://pubmed.ncbi.nlm.nih.gov/19669783/
 
 [^5]: Schwarts AM, Runge WO, Hutton WC, et al. Comparison of the Cotton and Fibula Hook tests for syndesmotic stability. Foot Ankle Int. 2020 May;41(5):504-510. PMID: 32070148. https://pubmed.ncbi.nlm.nih.gov/32070148/
+
+[^6]: Minihane KP, Lee C, Ahn C, et al. Comparison of lateral fibula plate and antiglide plate for fixation of fibular fractures in patients with ankle fractures. J Orthop Trauma. 2006 Oct;20(9):621-6. PMID: 17033466. https://pubmed.ncbi.nlm.nih.gov/17033466/
