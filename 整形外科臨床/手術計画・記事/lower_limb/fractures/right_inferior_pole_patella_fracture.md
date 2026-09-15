@@ -423,3 +423,27 @@ AR-7511およびネスプロンの結紮部は、正中前面中央を避け、�
 - 骨癒合・固定性を確認しながらROM拡大
 - closed chain中心に筋力訓練
 - 装具除去は伸展機構の安定性を確認して判断
+
+---
+
+## カンファレンス用まとめ
+
+右膝蓋骨下極骨折（AO/OTA 34-C1.3、下極粉砕型）に対し、仰臥位にて膝前面正中切開からORIFを施行した。下極骨片の粉砕が強く通常のtension band wiringでは把持困難と判断し、膝蓋腱付着部・soft tissue sleeveを温存しながら膝蓋腱を膝蓋骨本体へ縫着再建する方針とした。Arthrex 1.3 mm Tape（AR-7511）2-strandを膝蓋腱に内外側Krackow様縫合し、膝蓋骨本体に作成した3本のtransosseous tunnel（内側・中央・外側）を通して近位へ引き上げ固定（主固定）。ネスプロンテープ3 mmを膝蓋骨周囲締結として補強（protective augmentation）を追加した。膝屈曲20〜30°で健側30°側面像と比較しながらpatella baja予防を確認し、固定性良好を確認して閉創した。術後ニーブレース伸展位固定のうえ、6週以降より段階的ROM拡大・筋力訓練を開始する方針とした。
+
+---
+
+## 紹介状用まとめ（短縮版）
+
+右膝蓋骨下極骨折（AO/OTA 34-C1.3、下極粉砕型）に対し、Arthrex 1.3 mm Tape（AR-7511）Krackow縫合＋ネスプロンテープ周囲締結補強によるORIFを施行いたしました。transosseous tunnel法にて膝蓋腱を本体へ再建し、透視にて膝蓋骨高位・固定性良好を確認しております。術後ニーブレース伸展位固定のうえ、段階的ROM拡大・筋力訓練を継続中です。引き続きのリハビリテーションにつきましてご高診よろしくお願い申し上げます。
+
+---
+
+## 参考文献
+
+[^1]: Comparative Study of Inferior Pole of Patella Fracture Treated with Transosseous Technique using Modified Krackow's Technique Versus Traditional Anterior Tension Band Wiring. *PMC* 2024. [https://pmc.ncbi.nlm.nih.gov/articles/PMC11458228/](https://pmc.ncbi.nlm.nih.gov/articles/PMC11458228/)
+
+[^2]: Treatment of Unfixable Inferior Pole Fractures of the Patella Using an All-Suture Internal Fixation Technique. *PMC* 2024. [https://pmc.ncbi.nlm.nih.gov/articles/PMC10825245/](https://pmc.ncbi.nlm.nih.gov/articles/PMC10825245/)
+
+[^3]: A Novel Technique for Supplementing Transosseous Suture Repair of Inferior Pole Patella Fractures with a Tension Band. *PMC* 2020. [https://pmc.ncbi.nlm.nih.gov/articles/PMC7609527/](https://pmc.ncbi.nlm.nih.gov/articles/PMC7609527/)
+
+[^4]: Transosseous suture versus suture anchor fixation for inferior pole fractures of the patella in osteoporotic bone: a biomechanical study. *PMC* 2022. [https://pmc.ncbi.nlm.nih.gov/articles/PMC9719228/](https://pmc.ncbi.nlm.nih.gov/articles/PMC9719228/)
