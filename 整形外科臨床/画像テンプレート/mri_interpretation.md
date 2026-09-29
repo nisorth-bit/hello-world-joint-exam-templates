@@ -107,7 +107,7 @@
 | Bankart損傷 | 前下方関節唇の剥離・液体の入り込み | 前下方関節唇の剥離（疑い）、関節窩骨欠損（±）→ **骨欠損の定量はCT** |
 | Hill-Sachs | 骨頭後外側の陥凹（上方の軸位） | 骨頭後外側に陥凹（◯mm） |
 
-> **関節唇は単純MRIの感度に限界がある**。正常変異（上方の sublabral recess、前上方の sublabral foramen、Buford complex）を断裂と誤認しやすい → 関節唇損傷は「疑い」までとし、MR関節造影または専門医へ。SLAP分類は上級。
+> **関節唇は単純MRIの感度に限界がある**。正常変異（上方の sublabral recess、前上方の sublabral foramen、Buford complex）を断裂と誤認しやすい → 関節唇損傷は「疑い」までとし、診察所見と合わせて専門医へ。SLAP分類は上級。
 
 ### レッドフラッグ → 次の一手
 
@@ -200,7 +200,7 @@
 | 軸位 | T2 / PD | 手根管・正中神経、伸筋腱区画、DRUJ |
 | 矢状断 | T2 脂肪抑制 | 手根配列、屈筋腱 |
 
-> 1.5T・厚いスライスではTFCCの尺骨小窩（fovea）付着部の評価は困難 → 「評価困難」と書き、3TまたはMR関節造影へ。
+> 1.5T・厚いスライスではTFCCの尺骨小窩（fovea）付着部の評価は困難 → 「評価困難」と書き、臨床的に疑わしければ3T MRIまたは専門医へ。
 
 ### ★必須チェック
 
@@ -263,7 +263,7 @@
 |------|-----------|---------|
 | **冠状断（骨盤全体・両側）** | **T1、STIR** | **不顕性骨折・骨頭壊死・骨髄置換**、中殿筋腱 |
 | 軸位（骨盤全体） | T2 脂肪抑制 | 仙骨・恥骨、筋・腱、関節液 |
-| 患側の小FOV（**斜位軸位＝大腿骨頚部に平行**/矢状断/冠状断） | PD 脂肪抑制（3 mm以下） | 関節唇・軟骨・cam変形（関節唇の精査はMR関節造影が第一選択） |
+| 患側の小FOV（**斜位軸位＝大腿骨頚部に平行**/矢状断/冠状断） | PD 脂肪抑制（3 mm以下） | 関節唇・軟骨・cam変形 |
 
 > **骨折・壊死・腫瘍を探す目的なら「両側の冠状断T1＋STIR」だけで8割は答えが出る**。小FOVの患側だけでは骨盤・仙骨・反対側の病変を見逃す。
 
@@ -291,7 +291,7 @@
 | 軟骨下脆弱性骨折（SIF） | 軟骨下に**関節面と平行な不整な低信号線**＋広範な骨髄浮腫（高齢女性・骨粗鬆症） | 軟骨下脆弱性骨折疑い（ONFHの帯状低信号とは形態が異なる） | ○ |
 | 一過性骨萎縮症 | 骨頭〜頚部の**びまん性浮腫のみ**（帯状低信号・骨折線なし） | びまん性骨髄浮腫、帯状低信号なし | ○ |
 | 中殿筋腱断裂 | 大転子付着部の腱欠損・液体、付着部の露出（bald facet）、脂肪浸潤 | 中殿筋/小殿筋腱：（腱症/部分断裂/完全断裂）、転子部滑液包液（±） | ○ |
-| 関節唇損傷 | 関節唇の実質内/臼蓋付着部に液体信号 → 下記「関節唇の読み方」 | ◯時〜◯時 関節唇（変性/断裂/剥離）、paralabral cyst（±） | △（単純MRI）〜○（関節造影） |
+| 関節唇損傷 | 関節唇の実質内/臼蓋付着部に液体信号 → 下記「関節唇の読み方」 | ◯時〜◯時 関節唇（変性/断裂/剥離）、paralabral cyst（±） | △〜○ |
 | 近位ハムストリングス断裂 | 坐骨結節付着部の腱欠損・退縮 | 断裂（腱数：◯本）、退縮 ◯cm | ◎ |
 | 恥骨炎 | 恥骨結合両側の骨髄浮腫 | 恥骨結合周囲の骨髄浮腫 | ○ |
 
@@ -310,8 +310,9 @@
 
 **① 撮像と断面**
 
-- 精査は**MR関節造影が第一選択**（造影剤が断裂部に入り込み、単純MRIより感度が高い）。単純MRIなら**3T・小FOV・スライス厚 3 mm以下**で撮る
-- 単純MRI（1.5T・大FOV）で所見がなくても関節唇損傷は否定できない →「評価困難」または「否定できない」と書く
+- 関節唇は**患側の小FOV・PD（またはT2）脂肪抑制・スライス厚 3 mm以下**で見る。**骨盤全体の大FOVでは評価しない**（「評価困難」と書く）
+- 3Tの方が描出は良い。1.5Tでも小FOV・薄いスライスなら評価可能
+- **関節液が天然の造影剤になる**：関節液が少ないと断裂の液体信号が見えにくい → 所見がなくても臨床的に疑わしければ「否定できない」と書く
 - 断面ごとに見える部位が決まっている
 
 | 断面 | よく見える部位 |
@@ -336,7 +337,7 @@
 | 判定 | 所見 |
 |------|------|
 | **変性** | 関節唇内の信号上昇、**表面に達しない**。形態は保たれる |
-| **断裂** | **液体（造影剤）と同等の高信号が関節唇の実質内、または関節唇-軟骨境界に入り込む**。辺縁の不整・形態の崩れ（鈍化・断片化） |
+| **断裂** | **関節液と同等の高信号が関節唇の実質内、または関節唇-軟骨境界に入り込む**。辺縁の不整・形態の崩れ（鈍化・断片化） |
 | **剥離** | 臼蓋縁の付着部と関節唇の間に**液体が基部の全幅にわたって入り込む**（関節唇が臼蓋から離れる） |
 
 - **関節唇に接するparalabral cyst → 断裂の強い傍証**（嚢胞がある位置の関節唇を重点的に見直す）
@@ -367,17 +368,6 @@
 - **無症状の人でも、3T MRIで高い割合に関節唇断裂が見つかる**（Register 2012）
 - 「関節唇断裂＝痛みの原因」と書くのは、**鼠径部痛・FADIRテスト陽性・関節内注射での疼痛軽減**と一致するときだけ。一致しなければ「偶発所見の可能性」と書く
 
-**上級：Czerny分類（MR関節造影）**
-
-| Stage | 所見 |
-|-------|------|
-| 0 | 正常（三角形・均一低信号） |
-| I | 関節唇内の信号上昇、表面に達しない |
-| II | 造影剤が関節唇内に入り込む、臼蓋からの剥離なし |
-| III | 臼蓋から剥離 |
-
-> A：関節唇が三角形を保つ／B：関節唇が肥厚。80点ラインでは④の3択で十分。
-
 ### レッドフラッグ → 次の一手
 
 | 所見 | 次の一手 |
@@ -394,7 +384,7 @@
 【骨盤・両股関節 MRI】
 骨：頚部・転子部骨折線（なし/あり：部位）、骨盤輪（ ）、骨髄置換（なし）
 骨頭：帯状低信号（なし/あり：JIC Type◯）、SIF（±）、びまん性浮腫（±）
-関節唇：（MR関節造影/単純MRI ◯T）◯時〜◯時（正常/変性/断裂/剥離/評価困難）、paralabral cyst（±：◯mm）
+関節唇：（◯T・小FOV/大FOVのみ→評価困難）◯時〜◯時（正常/変性/断裂/剥離/評価困難）、paralabral cyst（±：◯mm）
 形態：cam（Alpha角 ◯°）、臼蓋形成不全/過被覆（X線 CE角 ◯°）、軟骨（ ）
 軟部：関節液（±）、中殿筋/小殿筋腱（ ）、ハムストリングス（ ）、腸腰筋（ ）
 判定：
@@ -849,7 +839,6 @@
 - Kijowski R, De Smet AA. MRI findings of osteochondritis dissecans of the capitellum with surgical correlation. AJR. 2005. https://pubmed.ncbi.nlm.nih.gov/?term=Kijowski+osteochondritis+dissecans+capitellum+surgical+correlation
 - Palmer AK. Triangular fibrocartilage complex lesions: a classification. J Hand Surg Am. 1989. https://pubmed.ncbi.nlm.nih.gov/?term=Palmer+triangular+fibrocartilage+complex+lesions+classification
 - 厚生労働省特発性大腿骨頭壊死症調査研究班. 特発性大腿骨頭壊死症の診断基準・病型分類（2001）. https://pubmed.ncbi.nlm.nih.gov/?term=Sugano+Japanese+Investigation+Committee+osteonecrosis+femoral+head+classification
-- Czerny C, et al. Lesions of the acetabular labrum: accuracy of MR imaging and MR arthrography in detection and staging. Radiology. 1996. https://pubmed.ncbi.nlm.nih.gov/?term=Czerny+lesions+acetabular+labrum+MR+arthrography+staging
 - Register B, et al. Prevalence of abnormal hip findings in asymptomatic participants: a prospective, blinded study. Am J Sports Med. 2012. https://pubmed.ncbi.nlm.nih.gov/?term=Register+prevalence+abnormal+hip+findings+asymptomatic+participants
 - De Smet AA, Tuite MJ. Use of the "two-slice-touch" rule for the MRI diagnosis of meniscal tears. AJR. 2006. https://pubmed.ncbi.nlm.nih.gov/?term=De+Smet+two-slice-touch+rule+meniscal+tears
 - Lerer DB, et al. The role of meniscal root pathology and radial meniscal tear in medial meniscal extrusion. Skeletal Radiol. 2004. https://pubmed.ncbi.nlm.nih.gov/?term=Lerer+meniscal+root+pathology+medial+meniscal+extrusion
