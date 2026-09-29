@@ -96,7 +96,7 @@
 
 ## 出典
 
-- [Clinical Anatomy of the Face for Filler and Botulinum Toxin Injection（Springer）](https://link.springer.com/book/10.1007/978-981-99-7133-6)
+- Clinical Anatomy of the Face for Filler and Botulinum Toxin Injection（Springer）: <https://link.springer.com/book/10.1007/978-981-99-7133-6>
 - [超音波でわかる運動器疾患（医書.jp）](https://store.isho.jp/search/detail/productId/2205944600)
 - [整形外科医のための局所麻酔法・ブロック療法 改訂第2版（メジカルビュー社）](https://www.medicalview.co.jp/catalog/ISBN978-4-7583-1870-9.html)
 - [Wide Awake Hand Surgery and Therapy Tips（Thieme）](https://shop.thieme.com/Wide-Awake-Hand-Surgery-and-Therapy-Tips/9781684202300)
