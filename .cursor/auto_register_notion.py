@@ -21,7 +21,7 @@ import re
 import urllib.request
 import urllib.error
 
-WORKSPACE  = "/Users/naokinishimura/Desktop/整形外科雑誌/hello-world"
+WORKSPACE  = "/Users/naokinishimura/Desktop/AI/hello-world"
 MAP_FILE   = os.path.join(WORKSPACE, ".cursor", "notion-page-map.json")
 SYNC_SCRIPT = os.path.join(WORKSPACE, ".cursor", "sync_to_notion.py")
 SCAN_ROOT  = os.path.join(WORKSPACE, "整形外科臨床", "手術計画・記事")

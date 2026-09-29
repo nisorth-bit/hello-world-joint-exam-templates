@@ -22,7 +22,7 @@ if [[ "$file_path" != *.md ]]; then
   echo '{}' ; exit 0
 fi
 
-WORKSPACE="/Users/naokinishimura/Desktop/整形外科雑誌/hello-world"
+WORKSPACE="/Users/naokinishimura/Desktop/AI/hello-world"
 SYNC_SCRIPT="$WORKSPACE/.cursor/sync_to_notion.py"
 
 # Run async so we don't block the agent

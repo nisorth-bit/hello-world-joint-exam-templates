@@ -12,7 +12,7 @@ import urllib.error
 import re
 import time
 
-WORKSPACE = "/Users/naokinishimura/Desktop/整形外科雑誌/hello-world"
+WORKSPACE = "/Users/naokinishimura/Desktop/AI/hello-world"
 MAP_FILE  = os.path.join(WORKSPACE, ".cursor", "notion-page-map.json")
 API_BASE  = "https://api.notion.com/v1"
 
