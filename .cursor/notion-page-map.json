@@ -63,7 +63,6 @@
   "整形外科臨床/手術計画・記事/upper_limb/hand/5th_metacarpal_neck_fracture_foucher_bouquet_pinning.md": "3b965fad-9a7d-81c6-9f5c-f13aff13c0f9",
   "整形外科臨床/手術計画・記事/lower_limb/fractures/calcaneal_fracture_westhues_percutaneous_reduction.md": "3c865fad-9a7d-81aa-830b-ca5511cd80c2",
   "整形外科臨床/診察テンプレート/injection_techniques.md": "3c065fad-9a7d-81f2-a2a6-f74760ec6e03",
-  "整形外科臨床/診察テンプレート/xray_reading.md": "3c065fad-9a7d-81dd-9fad-c4558c04443a",
   "整形外科臨床/手術計画・記事/spine/cervical_c6c7_acdf.md": "3c565fad-9a7d-81e5-997d-c459791c2832",
   "整形外科臨床/手術計画・記事/lower_limb/fractures/left_tibial_tubercle_avulsion_fracture_CCS.md": "3ce65fad-9a7d-8141-9da4-f22c80672335",
   "整形外科臨床/手術計画・記事/upper_limb/humerus/chronic_greater_tuberosity_fracture_massive_rct_rtsa.md": "3cf65fad-9a7d-811d-b178-ff399a4ab1bb",
@@ -71,5 +70,9 @@
   "整形外科臨床/手術計画・記事/lower_limb/fractures/inferior_pole_patella_fracture_TBW_furugori.md": "3d665fad-9a7d-8118-bac8-feec2cc8e19a",
   "整形外科臨床/手術計画・記事/upper_limb/wrist/wrist_distal_radius_volar_barton_orif_vlp.md": "3dc65fad-9a7d-819f-ac7d-d7000a83891a",
   "整形外科臨床/手術計画・記事/lower_limb/fractures/left_ankle_lateral_posterior_malleolus_fracture_SER3_ALPS_CCS.md": "3dc65fad-9a7d-81a1-8cd1-f2a68c9f2cc9",
-  "整形外科臨床/手術計画・記事/lower_limb/fractures/femoral_neck_fracture_ORIF_MDM_prima_hip_3screws.md": "3e865fad-9a7d-819d-9206-e6683b2b8aeb"
+  "整形外科臨床/手術計画・記事/lower_limb/fractures/femoral_neck_fracture_ORIF_MDM_prima_hip_3screws.md": "3e865fad-9a7d-819d-9206-e6683b2b8aeb",
+  "整形外科臨床/手術計画・記事/upper_limb/humerus/left_proximal_humerus_fracture_ORIF_deltopectoral.md": "3e865fad-9a7d-8183-a236-f7ffb82ab5d3",
+  "整形外科臨床/画像テンプレート/README.md": "3ea65fad-9a7d-81ea-9c4c-f590b2f8c17b",
+  "整形外科臨床/画像テンプレート/xray_reading.md": "3ea65fad-9a7d-81e6-9596-e808f897551b",
+  "整形外科臨床/画像テンプレート/mri_interpretation.md": "3ea65fad-9a7d-814e-8a11-ef715a634022"
 }
