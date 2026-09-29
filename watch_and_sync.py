@@ -11,7 +11,7 @@ import os
 import time
 import subprocess
 
-WORKSPACE = "/Users/naokinishimura/Desktop/整形外科雑誌/hello-world"
+WORKSPACE = "/Users/naokinishimura/Desktop/AI/hello-world"
 SYNC_SCRIPT = os.path.join(WORKSPACE, ".cursor", "sync_to_notion.py")
 
 try:
