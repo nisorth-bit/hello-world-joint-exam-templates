@@ -127,3 +127,171 @@ DTR：PTR ◯/◯, ATR ◯/◯、Babinski -/-
 [^1]: van der Windt DA, Simons E, Riphagen II, et al. Physical examination for lumbar radiculopathy due to disc herniation in patients with low-back pain. Cochrane Database Syst Rev. 2010;(2):CD007431. PMID: 20166095. https://pubmed.ncbi.nlm.nih.gov/20166095/
 
 [^2]: Laslett M, Aprill CN, McDonald B, Young SB. Diagnosis of sacroiliac joint pain: validity of individual provocation tests and composites of tests. Man Ther. 2005;10(3):207-218. PMID: 16038856. https://pubmed.ncbi.nlm.nih.gov/16038856/
+
+---
+
+## 旧版（2026-06-09作成・参考）
+
+> 改訂前のテンプレートをそのまま残したもの。**判断・記載は上の改訂版を優先する。**（旧版の頸椎の病的反射初期値「+」などは改訂版で修正済み）
+
+### 腰椎（整形外科 診察テンプレート Oのみ）
+
+**臨床的意義：** 腰椎疾患は椎間板ヘルニア（神経根症）・脊柱管狭窄症（間欠性跛行）・腰椎不安定症の鑑別が基本。SLRとFNSTの組み合わせで責任高位をスクリーニングする。
+
+- 姿勢：正常/異常
+- 歩容：正常/異常
+- 筋萎縮：なし/+、傍脊柱筋-/+、SIJ-/+
+- L-spine ROM：Flex 45/45, Ext 30/30, Rot 40/40, LB 50/50
+- MMT：I/P 5/5, Quad 5/5, Ham 5/5, TA 5/5, EHL 5/5, FHL 5/5, Pero 5/5
+- 感覚：正常/低下（　　　　　　）
+- DTR：PTR+/+, ATR+/+
+- 特殊テスト（疑う疾患に応じて選択）
+  - 神経根症：SLR-/- Bragard-/- CrossSLR-/- FNST-/-（L2-4）
+  - 神経根症補助：Slump-/-
+  - 椎間関節/後方要素：Kemp-/-
+  - 分離症/すべり症：Stork（single-leg hyperextension）-/-
+  - 非器質性サイン：Waddell signs-/-（慢性腰痛・心因性鑑別）
+  - 仙腸関節：FABER-/-（必要時）Gaenslen-/- Thigh thrust-/-（必要時）
+
+#### 略語一覧
+
+| 略語 | 英語 | 日本語 |
+|------|------|--------|
+| SIJ | Sacroiliac Joint | 仙腸関節 |
+| SLR | Straight Leg Raising | 下肢伸展挙上テスト |
+| FNST | Femoral Nerve Stretch Test | 大腿神経伸張テスト |
+| I/P | Iliopsoas | 腸腰筋 |
+| TA | Tibialis Anterior | 前脛骨筋 |
+| EHL | Extensor Hallucis Longus | 長母趾伸筋 |
+| FHL | Flexor Hallucis Longus | 長母趾屈筋 |
+| Pero | Peroneal muscles | 腓骨筋群 |
+| PTR | Patellar Tendon Reflex | 膝蓋腱反射 |
+| ATR | Achilles Tendon Reflex | アキレス腱反射 |
+| Quad | Quadriceps | 大腿四頭筋 |
+| Ham | Hamstrings | ハムストリングス |
+| LB | Lateral bending | 側屈 |
+| ROM | Range of Motion | 関節可動域 |
+| MMT | Manual Muscle Test | 徒手筋力テスト |
+| DTR | Deep Tendon Reflex | 深部腱反射 |
+| FABER | Flexion Abduction External Rotation | 股屈曲外転外旋テスト |
+
+#### 特殊テスト 詳細
+
+##### 1. SLR（Straight Leg Raising / Lasègue test）（下肢伸展挙上テスト）
+
+**目的**：坐骨神経（sciatic nerve）への張力を利用し、L4〜S1神経根の圧迫・刺激を評価する。  
+**肢位**：仰臥位、膝関節伸展位。  
+**方法**：検者が踵部を持ち膝関節伸展を保持したまま股関節を屈曲させ、放散痛が出現した角度を記録する。  
+**陽性**：30〜70°の範囲で坐骨神経の走行に沿った下肢放散痛（膝下まで）が誘発される。単なる背部痛・ハムストリングス緊張感は陽性としない。  
+**示唆**：L4/5・L5/S1椎間板ヘルニアによる神経根症。感度は高いが特異度は低い。
+
+---
+
+##### 2. Bragard sign（ブラガルドサイン）
+
+**目的**：SLR陽性時に神経根性疼痛であることを確認し、ハムストリングス緊張との鑑別を行う。  
+**肢位**：仰臥位、SLRで放散痛が出現した角度から少し下げた肢位。  
+**方法**：SLRで放散痛が生じた角度から股関節屈曲を少し戻した後、足関節を背屈（dorsiflexion）させる。  
+**陽性**：足関節背屈により放散痛が再現または増強する。  
+**示唆**：L5/S1神経根症（椎間板ヘルニア）。神経根への追加張力による再現性が高く、SLRの特異度を補完する。
+
+---
+
+##### 3. Cross SLR（交差下肢伸展挙上テスト）
+
+**目的**：大きな椎間板ヘルニア（特に中央型・傍中央型）による神経根への圧迫を評価する。  
+**肢位**：仰臥位。  
+**方法**：健側（症状のない側）の下肢でSLRを施行する。  
+**陽性**：健側のSLRにより患側下肢に放散痛が誘発される。  
+**示唆**：大型椎間板ヘルニア（中央型〜傍中央型）。感度は低いが特異度が非常に高く、陽性であれば大きなヘルニアの強い証拠となる。
+
+---
+
+##### 4. FNST（Femoral Nerve Stretch Test）（大腿神経伸張テスト）
+
+**目的**：大腿神経（femoral nerve）を支配するL2〜L4神経根の圧迫を評価する。  
+**肢位**：腹臥位または側臥位。  
+**方法**：検者が膝関節を最大屈曲させ、股関節を過伸展させる。  
+**陽性**：大腿前面への放散痛・シビレが誘発される。  
+**示唆**：L2〜L4神経根症（高位腰椎椎間板ヘルニア、腰椎狭窄症）。SLRが陰性でも本テストが陽性の場合は高位病変を考慮する。
+
+---
+
+##### 5. Slump test（スランプテスト）
+
+**目的**：神経硬膜（dura mater）および坐骨神経への張力を加え、神経根症またはニューロダイナミクス障害を評価する。  
+**肢位**：座位、膝関節伸展・足関節背屈位。  
+**方法**：患者に体幹を前屈（slump）させ、頸椎も屈曲させる。その後足関節背屈を維持したまま膝を伸展させ、放散痛を確認する。頸椎伸展により症状が軽減するかを確認する。  
+**陽性**：患側下肢に放散痛が誘発され、頸椎伸展により症状が軽減する。  
+**示唆**：神経根症（腰椎椎間板ヘルニア）、腸脛靭帯・梨状筋による神経絞扼。SLRより感度が高いとされる。
+
+---
+
+##### 6. Kemp test（ケンプテスト）
+
+**目的**：椎間関節（facet joint）由来の疼痛または腰椎後方要素への圧迫を評価する。  
+**肢位**：立位または座位。  
+**方法**：患者に体幹を後方伸展させながら患側へ側屈・回旋させる（quadrant position）。  
+**陽性**：腰部〜殿部に疼痛が誘発される。下肢放散痛を伴う場合は神経根への圧迫も考慮する。  
+**示唆**：椎間関節症、腰椎分離症・すべり症。後方伸展で増悪する腰痛の評価に用いる。
+
+---
+
+##### 7. Gaenslen test（ゲンスレンテスト）
+
+**目的**：仙腸関節（SIJ）疼痛を評価する（股関節テンプレートと共通）。  
+**肢位**：仰臥位、患者を検査台の端に横にし、健側股関節・膝関節を最大屈曲する。  
+**方法**：患側下肢を検査台から垂らして股関節を過伸展させ、SIJに剪断力をかける。  
+**陽性**：仙腸関節部（殿部〜仙骨部）に疼痛が誘発される。  
+**示唆**：仙腸関節炎、仙腸関節機能障害。腰椎由来の疼痛との鑑別において有用。
+
+---
+
+##### 8. Thigh thrust test（大腿スラストテスト）
+
+**目的**：仙腸関節疼痛を評価する（股関節テンプレートと共通）。  
+**肢位**：仰臥位、股関節90°屈曲・軽度内転位。  
+**方法**：検者が大腿軸方向（後方）に圧を加え、SIJに剪断力をかける。  
+**陽性**：仙腸関節部に疼痛が誘発される。  
+**示唆**：仙腸関節炎、仙腸関節機能障害。SIJテストのなかで最も感度・特異度が高いとされる。
+
+---
+
+##### 9. Stork test（ストークテスト / 片脚過伸展テスト）
+
+**目的**：腰椎分離症（spondylolysis）および腰椎すべり症（spondylolisthesis）のスクリーニングを行う。後方要素（椎弓峡部：pars interarticularis）へのストレスを評価する。  
+**肢位**：立位、片脚立ち。  
+**方法**：患者が片脚立ちの状態で腰椎を後方伸展させる。左右それぞれで施行する。  
+**陽性**：片脚立ち伸展により同側腰部〜殿部に疼痛が誘発される。  
+**示唆**：腰椎分離症（pars interarticularis stress reaction）、腰椎すべり症。感度17〜50%、特異度72〜87%と感度は低いが、若年スポーツ選手の腰痛では必ず確認する。
+
+---
+
+##### 10. Waddell signs（ワデルサイン）
+
+**目的**：非器質性（non-organic）腰痛の鑑別。心理社会的因子または機能性腰痛を示す5徴候を評価する。  
+**肢位**：各テストにより異なる。  
+**方法**：以下の5徴候を系統的に評価する。  
+**陽性**：各徴候の評価基準は以下の通り：  
+①表在性圧痛（Superficial tenderness）：皮膚をつまんだだけで広範な圧痛を訴える；  
+②軸圧・回旋による疼痛（Simulation tests）：頭頂部への軸圧や体幹一体回旋（腰椎は動かない動作）で腰痛を訴える；  
+③散漫な陽性テスト（Distraction）：仰臥位SLR陽性でも座位での同等の操作では痛みを訴えない；  
+④神経解剖学的に説明できない症状分布（Regional disturbances）：非皮節性の広範な感覚障害・筋力低下；  
+⑤過剰反応（Overreaction）：疼痛刺激に対し不均衡な言語・表情・姿勢反応を示す。  
+**示唆**：3/5以上陽性で非器質性因子（心理社会的問題）を疑う。3項目以上陽性でLR+5.5。器質性疾患の除外後に評価する。
+
+---
+
+#### 参考文献（特殊テストの診断精度）
+
+| テスト | 感度 | 特異度 | LR+ | 出典 |
+|--------|------|--------|-----|------|
+| SLR（椎間板ヘルニア/神経根症） | 72–97% | 11–66% | 1.2–2.8 | Deville WL et al. Spine 2000; PMID 23220802 |
+| Cross SLR（椎間板ヘルニア） | 23–42% | 85–100% | 2.8–10 | van der Windt DA et al. BJGP 2010 |
+| Bragard sign（L4/5・L5/S1） | 60% | 75% | 2.4 | Majlesi J et al. J Clin Rheumatol 2008 |
+| FNST（L2–L4神経根症） | 84% | 83% | 4.9 | Estridge MN et al. J Neurosurg 1982 |
+| Stork test（腰椎分離症） | 17–50% | 72–87% | — | Masci L et al. Br J Sports Med 2006 |
+| Waddell signs（非器質性腰痛） | — | — | LR+5.5（3項目以上） | Waddell G et al. Spine 1980 |
+
+[^old1]: Deville WL, et al. The test of Lasègue: systematic review of the accuracy in diagnosing herniated discs. Spine. 2000;25(9):1140-1147. https://pubmed.ncbi.nlm.nih.gov/23220802/
+[^old2]: Majlesi J, et al. The sensitivity and specificity of the Slump and the Straight Leg Raising tests in patients with lumbar disc herniation. J Clin Rheumatol. 2008;14(2):87-91.
