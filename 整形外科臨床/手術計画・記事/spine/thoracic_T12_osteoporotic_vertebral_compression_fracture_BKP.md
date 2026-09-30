@@ -205,8 +205,8 @@ T12骨粗鬆症性椎体骨折に対し、経皮的バルーン椎体形成術�
 
 [^3]: Genant HK, Wu CY, van Kuijk C, Nevitt MC. Vertebral fracture assessment using a semiquantitative technique. J Bone Miner Res. 1993;8(9):1137-1148. PMID: 8237484. https://pubmed.ncbi.nlm.nih.gov/8237484/
 
-[^4]: Tsujio T, Nakamura H, Terai H, et al. Characteristic radiographic or magnetic resonance images of fresh osteoporotic vertebral fractures predicting potential risk for nonunion: a prospective multicenter study. Spine (Phila Pa 1976). 2011;36(15):1229-1235. PMID: 21217450. https://pubmed.ncbi.nlm.nih.gov/21217450/
+[^4]: Tsujio T, Nakamura H, Terai H, et al. Characteristic radiographic or magnetic resonance images of fresh osteoporotic vertebral fractures predicting potential risk for nonunion: a prospective multicenter study. Spine (Phila Pa 1976). 2011;36(15):1229-1235. PMID: 21217433. https://pubmed.ncbi.nlm.nih.gov/21217433/
 
 [^5]: Hulme PA, Krebs J, Ferguson SJ, Berlemann U. Vertebroplasty and kyphoplasty: a systematic review of 69 clinical studies. Spine (Phila Pa 1976). 2006;31(17):1983-2001. PMID: 16924218. https://pubmed.ncbi.nlm.nih.gov/16924218/
 
-[^6]: Fribourg D, Tang C, Sra P, Delamarter R, Bae H. Incidence of subsequent vertebral fracture after kyphoplasty. Spine (Phila Pa 1976). 2004;29(20):2270-2276. PMID: 15480141. https://pubmed.ncbi.nlm.nih.gov/15480141/
+[^6]: Fribourg D, Tang C, Sra P, Delamarter R, Bae H. Incidence of subsequent vertebral fracture after kyphoplasty. Spine (Phila Pa 1976). 2004;29(20):2270-2276. PMID: 15480139. https://pubmed.ncbi.nlm.nih.gov/15480139/
