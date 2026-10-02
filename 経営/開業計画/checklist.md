@@ -17,7 +17,7 @@
 
 ## 定期的に見るページ（外来医師過多区域）
 
-月1回確認する。都が区域の指定を公表したら、[`tokyo_inquiry_draft.md`](tokyo_inquiry_draft.md) の全文版で、公表資料から読み取れない点だけを照会する。
+月1回確認する（毎月1日 9:00頃にクラウドのルーティンが自動確認し、結果を https://claude.ai/code/routines/trig_01GmbqerztmGuFdozAJM9vjJ に報告する。この表は自動では更新されないので、変更の報告があったときに手で更新する）。都が区域の指定を公表したら、[`tokyo_inquiry_draft.md`](tokyo_inquiry_draft.md) の全文版で、公表資料から読み取れない点だけを照会する。
 
 | ページ | 見る点 | 最終確認日 | 結果 |
 |---|---|---|---|
