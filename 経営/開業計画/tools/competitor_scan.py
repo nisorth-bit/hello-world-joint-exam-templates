@@ -16,17 +16,30 @@ import csv, io, json, math, re, subprocess, sys, time
 from pathlib import Path
 
 WARDS = {  # 病院なびのURL名: 区名
-    "kotoku": "江東区", "sumidaku": "墨田区", "arakawaku": "荒川区", "taitoku": "台東区",
-    "minatoku": "港区", "meguroku": "目黒区", "setagayaku": "世田谷区",
-    "nakanoku": "中野区", "nerimaku": "練馬区",
+    "kotoku": "江東区", "sumidaku": "墨田区", "arakawaku": "荒川区",
+    "edogawaku": "江戸川区", "adachiku": "足立区", "katsushikaku": "葛飾区",
+    "taitoku": "台東区", "minatoku": "港区", "shibuyaku": "渋谷区", "shinagawaku": "品川区",
+    "meguroku": "目黒区", "setagayaku": "世田谷区", "nakanoku": "中野区", "suginamiku": "杉並区",
+    "nerimaku": "練馬区", "itabashiku": "板橋区", "kitaku": "北区",
 }
-OUTSIDE = ["江東区", "墨田区", "荒川区"]  # 外来医師過多区域の候補外
+OUTSIDE = ["江東区", "墨田区", "荒川区", "江戸川区", "足立区", "葛飾区"]  # 外来医師過多区域の候補外
 CODES = {"013": "整形外科", "021": "皮膚科"}
-STATIONS = {  # 駅のおおよその座標
-    "豊洲": (35.6549, 139.7963), "門前仲町": (35.6718, 139.7960), "清澄白河": (35.6822, 139.7990),
-    "木場": (35.6694, 139.8068), "東陽町": (35.6696, 139.8176), "住吉": (35.6893, 139.8155),
-    "亀戸": (35.6974, 139.8263), "錦糸町": (35.6969, 139.8139), "押上": (35.7104, 139.8134),
-    "南千住": (35.7326, 139.7990), "町屋": (35.7425, 139.7812), "日暮里": (35.7278, 139.7708),
+STATIONS = {  # 駅のおおよその座標と、候補外/候補内
+    "豊洲": (35.6549, 139.7963, "候補外"), "門前仲町": (35.6718, 139.7960, "候補外"),
+    "清澄白河": (35.6822, 139.7990, "候補外"), "木場": (35.6694, 139.8068, "候補外"),
+    "東陽町": (35.6696, 139.8176, "候補外"), "住吉": (35.6893, 139.8155, "候補外"),
+    "亀戸": (35.6974, 139.8263, "候補外"), "錦糸町": (35.6969, 139.8139, "候補外"),
+    "押上": (35.7104, 139.8134, "候補外"), "南千住": (35.7326, 139.7990, "候補外"),
+    "町屋": (35.7425, 139.7812, "候補外"), "日暮里": (35.7278, 139.7708, "候補外"),
+    "北千住": (35.7497, 139.8049, "候補外"), "綾瀬": (35.7622, 139.8250, "候補外"),
+    "亀有": (35.7665, 139.8477, "候補外"), "金町": (35.7697, 139.8704, "候補外"),
+    "新小岩": (35.7170, 139.8580, "候補外"), "船堀": (35.6838, 139.8640, "候補外"),
+    "西葛西": (35.6646, 139.8590, "候補外"), "葛西": (35.6636, 139.8726, "候補外"),
+    "中野": (35.7056, 139.6657, "候補内"), "荻窪": (35.7046, 139.6201, "候補内"),
+    "練馬": (35.7379, 139.6540, "候補内"), "大山": (35.7484, 139.7025, "候補内"),
+    "赤羽": (35.7778, 139.7209, "候補内"), "学芸大学": (35.6287, 139.6853, "候補内"),
+    "三軒茶屋": (35.6436, 139.6710, "候補内"), "白金台": (35.6379, 139.7262, "候補内"),
+    "広尾": (35.6522, 139.7222, "候補内"),
 }
 POP_URL = "https://www.toukei.metro.tokyo.lg.jp/juukiy/jy26rv0200.csv"  # 住民基本台帳 令和8年1月1日
 AGE_URL = "https://www.toukei.metro.tokyo.lg.jp/juukiy/jy26rv1000.csv"  # 平均年齢
@@ -38,8 +51,12 @@ def curl(url):
 
 
 def fetch(work):
-    out = []
+    f = work / "clinics.json"
+    out = json.loads(f.read_text(encoding="utf-8")) if f.exists() else []
+    done = {x["ward"] for x in out}
     for w in WARDS:
+        if w in done:  # 取得済みの区は飛ばす（取り直すときは clinics.json を消す）
+            continue
         for c in CODES:
             p = 1
             while p <= 40:
@@ -124,16 +141,16 @@ def report(work):
               f"{round(p / len(om), -2):,.0f} | {len(s)} | {len(sm)} | {round(p / len(sm), -2):,.0f} |")
 
     print()
-    print("| 駅 | 整形主 500m | 整形主 1km | うちリハ標榜 1km | 皮膚主 500m | 皮膚主 1km |")
-    print("|---|---:|---:|---:|---:|---:|")
+    print("| 駅 | 規制 | 整形主 500m | 整形主 1km | うちリハ標榜 1km | 皮膚主 500m | 皮膚主 1km | 最寄りの掲載院まで |")
+    print("|---|---|---:|---:|---:|---:|---:|---:|")
     near = {}
-    for n, (la, lo) in STATIONS.items():
+    for n, (la, lo, zone) in STATIONS.items():
         k = lambda x, la=la, lo=lo: dist(la, lo, x["lat"], x["lon"])
         o1 = sorted([x for x in d if ortho_main(x) and k(x) <= 1000], key=k)
         s1 = sorted([x for x in d if derm_main(x) and k(x) <= 1000], key=k)
         near[n] = (o1, s1, k)
-        print(f"| {n} | {sum(k(x) <= 500 for x in o1)} | {len(o1)} | {sum(map(reha, o1))} | "
-              f"{sum(k(x) <= 500 for x in s1)} | {len(s1)} |")
+        print(f"| {n} | {zone} | {sum(k(x) <= 500 for x in o1)} | {len(o1)} | {sum(map(reha, o1))} | "
+              f"{sum(k(x) <= 500 for x in s1)} | {len(s1)} | {round(min(map(k, d)), -1):.0f}m |")
 
     print()
     for n, (o1, s1, k) in near.items():
