@@ -128,7 +128,7 @@ def report(work):
     print("|---|---:|---:|---:|---:|---:|")
     near = {}
     for n, (la, lo) in STATIONS.items():
-        k = lambda x: dist(la, lo, x["lat"], x["lon"])
+        k = lambda x, la=la, lo=lo: dist(la, lo, x["lat"], x["lon"])
         o1 = sorted([x for x in d if ortho_main(x) and k(x) <= 1000], key=k)
         s1 = sorted([x for x in d if derm_main(x) and k(x) <= 1000], key=k)
         near[n] = (o1, s1, k)
