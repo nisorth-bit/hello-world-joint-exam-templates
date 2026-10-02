@@ -17,11 +17,11 @@
 
 ## 定期的に見るページ（外来医師過多区域）
 
-月1回確認する（毎月1日 9:00頃にクラウドのルーティンが自動確認し、結果を https://claude.ai/code/routines/trig_01GmbqerztmGuFdozAJM9vjJ に報告する。この表は自動では更新されないので、変更の報告があったときに手で更新する）。都が区域の指定を公表したら、[`tokyo_inquiry_draft.md`](tokyo_inquiry_draft.md) の全文版で、公表資料から読み取れない点だけを照会する。
+月1回確認する。毎月1日 9:00 にこのMacで [`tools/check_tokyo_gairai.py`](tools/check_tokyo_gairai.py) が自動実行され（launchd：`~/Library/LaunchAgents/com.nisorth.tokyo-gairai-check.plist`）、下の表の最終確認日・結果を更新してコミットする。基準（更新日2026年4月24日・「検討を進めております」の文面）から変わったときと取得に失敗したときは、macOSの通知が出る。都が区域の指定を公表したら、[`tokyo_inquiry_draft.md`](tokyo_inquiry_draft.md) の全文版で、公表資料から読み取れない点だけを照会する。
 
 | ページ | 見る点 | 最終確認日 | 結果 |
 |---|---|---|---|
-| [東京都外来医療計画（東京都保健医療局）](https://www.hokeniryo.metro.tokyo.lg.jp/iryo/iryo_hoken/kanren/gairaikeikaku) | 更新日が2026-04-24から変わったか。「外来医師過多区域に係る無床診療所の開設について」の節に、指定された区・地域外来医療（要請される機能）・事前届出の様式と提出先が載ったか | 2026-10-02 | 未指定（「検討を進めております」のまま） |
+| [東京都外来医療計画（東京都保健医療局）](https://www.hokeniryo.metro.tokyo.lg.jp/iryo/iryo_hoken/kanren/gairaikeikaku) | 更新日が2026-04-24から変わったか。「外来医師過多区域に係る無床診療所の開設について」の節に、指定された区・地域外来医療（要請される機能）・事前届出の様式と提出先が載ったか | 2026-10-02 | 未指定（更新日2026年4月24日・「検討を進めております」のまま） |
 
 | 項目 | 担当・期限 | 完了 |
 |---|---|---|
