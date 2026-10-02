@@ -5,6 +5,7 @@
 使い方:
   python3 tools/competitor_scan.py fetch  <作業フォルダ>   # 一覧と人口表を取得（数分かかる）
   python3 tools/competitor_scan.py report <作業フォルダ>   # Markdownの表を出力
+  python3 tools/competitor_scan.py commute <作業フォルダ>  # 四谷から各駅への車の所要時間（推計）
 取得データはリポジトリに置かない（作業フォルダは /tmp など）。
 
 分類の決め方（粗い近似）:
@@ -41,6 +42,8 @@ STATIONS = {  # 駅のおおよその座標と、候補外/候補内
     "三軒茶屋": (35.6436, 139.6710, "候補内"), "白金台": (35.6379, 139.7262, "候補内"),
     "広尾": (35.6522, 139.7222, "候補内"),
 }
+ORIGIN = (35.6860, 139.7302)  # 四谷駅
+CONGESTED_KMH = 15.0  # 区部の混雑時平均旅行速度（平成27年度道路交通センサス、東京都建設局）
 POP_URL = "https://www.toukei.metro.tokyo.lg.jp/juukiy/jy26rv0200.csv"  # 住民基本台帳 令和8年1月1日
 AGE_URL = "https://www.toukei.metro.tokyo.lg.jp/juukiy/jy26rv1000.csv"  # 平均年齢
 
@@ -159,9 +162,26 @@ def report(work):
         print("  - 皮膚：" + ("、".join(f"{x['name']}（{round(k(x), -1):.0f}m）" for x in s1) or "なし"))
 
 
+def commute(work):
+    """渋滞なし（OSRMの経路検索）と、同じ経路距離を混雑時の平均速度で走った場合の2つを出す。"""
+    names = list(STATIONS)
+    pts = [ORIGIN] + [STATIONS[n][:2] for n in names]
+    coords = ";".join(f"{lo},{la}" for la, lo in pts)
+    base = f"https://router.project-osrm.org/table/v1/driving/{coords}?annotations=duration,distance"
+    go = json.loads(curl(base + "&sources=0"))
+    back = json.loads(curl(base + "&destinations=0"))
+    print("| 駅 | 規制 | 経路距離（往/復） | 渋滞なし（往/復） | 混雑時の推計（往/復） |")
+    print("|---|---|---:|---:|---:|")
+    for i, n in enumerate(names, 1):
+        d1, d2 = go["distances"][0][i] / 1000, back["distances"][i][0] / 1000
+        t1, t2 = go["durations"][0][i] / 60, back["durations"][i][0] / 60
+        c1, c2 = d1 / CONGESTED_KMH * 60, d2 / CONGESTED_KMH * 60
+        print(f"| {n} | {STATIONS[n][2]} | {d1:.1f}/{d2:.1f}km | {t1:.0f}/{t2:.0f}分 | {c1:.0f}/{c2:.0f}分 |")
+
+
 if __name__ == "__main__":
-    if len(sys.argv) != 3 or sys.argv[1] not in ("fetch", "report"):
+    if len(sys.argv) != 3 or sys.argv[1] not in ("fetch", "report", "commute"):
         sys.exit(__doc__)
     work = Path(sys.argv[2])
     work.mkdir(parents=True, exist_ok=True)
-    fetch(work) if sys.argv[1] == "fetch" else report(work)
+    {"fetch": fetch, "report": report, "commute": commute}[sys.argv[1]](work)
