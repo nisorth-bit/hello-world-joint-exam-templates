@@ -19,7 +19,7 @@ from pathlib import Path
 WARDS = {  # 病院なびのURL名: 区名
     "kotoku": "江東区", "sumidaku": "墨田区", "arakawaku": "荒川区",
     "edogawaku": "江戸川区", "adachiku": "足立区", "katsushikaku": "葛飾区",
-    "taitoku": "台東区", "minatoku": "港区", "shibuyaku": "渋谷区", "shinagawaku": "品川区",
+    "taitoku": "台東区", "chuuoku": "中央区", "bunkyoku": "文京区", "minatoku": "港区", "shibuyaku": "渋谷区", "shinagawaku": "品川区",
     "meguroku": "目黒区", "setagayaku": "世田谷区", "nakanoku": "中野区", "suginamiku": "杉並区",
     "nerimaku": "練馬区", "itabashiku": "板橋区", "kitaku": "北区",
 }
