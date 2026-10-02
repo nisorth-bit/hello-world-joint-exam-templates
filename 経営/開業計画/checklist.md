@@ -17,7 +17,7 @@
 
 ## 定期的に見るページ（外来医師過多区域）
 
-月1回確認する。毎月1日 9:00 にこのMacで [`tools/check_tokyo_gairai.py`](tools/check_tokyo_gairai.py) が自動実行され（launchd：`~/Library/LaunchAgents/com.nisorth.tokyo-gairai-check.plist`）、下の表の最終確認日・結果を更新してコミットする。基準（更新日2026年4月24日・「検討を進めております」の文面）から変わったときと取得に失敗したときは、macOSの通知が出る。都が区域の指定を公表したら、[`tokyo_inquiry_draft.md`](tokyo_inquiry_draft.md) の全文版で、公表資料から読み取れない点だけを照会する。
+月1回確認する。毎月1日 9:00 にこのMacで確認スクリプトが自動実行され（launchd：`~/Library/LaunchAgents/com.nisorth.tokyo-gairai-check.plist`）、結果をmacOSの通知で知らせる。基準は更新日2026年4月24日と「検討を進めております」の文面。記録は `~/Library/Application Support/tokyo-gairai-check/check.log` に残る。自動実行ではデスクトップ配下に書き込めないため、下の表は自動では更新されない。表を更新するときは `python3 tools/check_tokyo_gairai.py` を手で実行する（[`tools/check_tokyo_gairai.py`](tools/check_tokyo_gairai.py)）。都が区域の指定を公表したら、[`tokyo_inquiry_draft.md`](tokyo_inquiry_draft.md) の全文版で、公表資料から読み取れない点だけを照会する。
 
 | ページ | 見る点 | 最終確認日 | 結果 |
 |---|---|---|---|

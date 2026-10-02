@@ -2,11 +2,15 @@
 """東京都外来医療計画ページの月次確認（外来医師過多区域の指定の公表を見逃さないため）。
 
 ページの更新日と「検討を進めております」の文面を基準と比べ、
-checklist.md の「定期的に見るページ」表（最終確認日・結果）を更新してコミットする。
-基準から変わったとき・取得できなかったときは macOS の通知を出す。
+結果を macOS の通知で知らせ、checklist.md の「定期的に見るページ」表（最終確認日・結果）を
+更新してコミットする。
 
 実行: python3 tools/check_tokyo_gairai.py [--no-commit]
 定期実行: ~/Library/LaunchAgents/com.nisorth.tokyo-gairai-check.plist（毎月1日 9:00）
+  launchd からはデスクトップ配下を読めない（macOSのプライバシー保護）ため、
+  このファイルのコピーを ~/Library/Application Support/tokyo-gairai-check/ に置いて実行する。
+  その場合 checklist.md は更新できず、通知とログだけになる。
+  このファイルを直したら、コピーも置き換えること。
 """
 import datetime
 import html
@@ -20,7 +24,7 @@ BASE_UPDATED = "2026年4月24日"  # 基準の更新日。指定公表を反映�
 BASE_PHRASE = "検討を進めております"  # 未指定の間は節にこの文面がある
 SECTION = "外来医師過多区域に係る無床診療所の開設について"
 
-PLAN_DIR = Path(__file__).resolve().parent.parent
+PLAN_DIR = Path.home() / "Desktop/AI/hello-world/経営/開業計画"
 CHECKLIST = PLAN_DIR / "checklist.md"
 ROW_PREFIX = "| [東京都外来医療計画"
 
@@ -87,15 +91,17 @@ def notify(message):
 def main():
     today = datetime.date.today().isoformat()
     changed, result = judge(fetch())
-    print(f"{today} {result}")
+    print(f"{today} {result}", flush=True)
+    notify(re.sub(r'[*"]', "", result))
 
-    if not update_checklist(today, result):
-        print("checklist.md の該当行が見つからない")
-        notify("checklist.md の該当行が見つかりません")
+    try:
+        found = update_checklist(today, result)
+    except OSError as e:
+        print(f"checklist.md を更新できない（{e.strerror}）。通知のみ", flush=True)
+        return 0
+    if not found:
+        print("checklist.md の該当行が見つからない", flush=True)
         return 1
-
-    if changed:
-        notify(re.sub(r"[*\"]", "", result))
 
     if "--no-commit" not in sys.argv:
         subprocess.run(
