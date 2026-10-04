@@ -18,8 +18,8 @@
 ### 実行フロー
 1. mdファイル作成
 2. Notion ページ作成（curl）
-3. notion-page-map.json に追記
-4. sync_to_notion.py で同期
+3. `.cursor/notion-page-map.json` に追記
+4. `.cursor/sync_to_notion.py` で同期
 5. git add → git commit（hookがNotion自動登録を処理）
 
 ### ファイル配置
@@ -95,7 +95,7 @@ pubDate: date
 
 ### 本番デプロイ条件
 睡眠・男性更年期・女性更年期の三本柱が揃うまでデプロイしない。
-デプロイ時は `astro.config.mjs` の `site` を本番URLに変更する。
+`astro.config.mjs` の `site` は本番URL（`https://vivoclinic.jp`）に設定済み。
 
 ### 記事の置き場
 - 公開記事: `blog-site/src/content/blog/*.md`

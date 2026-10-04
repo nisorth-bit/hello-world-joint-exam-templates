@@ -7,7 +7,8 @@
 主な構成:
 
 - `blog-site/`: Astro + Markdown の公開用ブログサイト
-- `経営/`: 開業計画、オンライン睡眠クリニック、マーケティング、財務、記事原稿など
+- `経営/`: 開業計画、マーケティング、財務、記事原稿など
+- `オンラインクリニック/`: オンライン睡眠クリニックの戦略・記事バックログ・原稿下書き・フェーズ別企画
 - `整形外科臨床/`: 診察テンプレート、手術計画・記事など
 - `.cursor/`: Markdown と Notion の同期設定・スクリプト
 - `watch_and_sync.py`: Markdown 変更を監視して Notion に同期するスクリプト
@@ -65,9 +66,9 @@ Node.js は `>=22.12.0` が前提。
 
 非公開の下書きは主に以下に置かれている:
 
-- `経営/オンライン睡眠クリニック/drafts/sleep/`
-- `経営/オンライン睡眠クリニック/drafts/male/`
-- `経営/オンライン睡眠クリニック/drafts/female/`
+- `オンラインクリニック/content/drafts/sleep/`
+- `オンラインクリニック/content/drafts/male/`
+- `オンラインクリニック/content/drafts/female/`
 
 下書きを公開記事へ移す場合は、ユーザーの明示的な指示を待つ。
 
@@ -96,7 +97,7 @@ npm run build
 - `blog-site/src/pages/privacy.astro`
 - `blog-site/src/pages/disclaimer.astro`
 
-現在 `astro.config.mjs` の `site` は `https://example.com` のため、本番 URL 決定後に変更する。
+`astro.config.mjs` の `site` は本番 URL（`https://vivoclinic.jp`）に設定済み。
 
 ## 変更してはいけないもの
 
