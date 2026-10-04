@@ -107,7 +107,7 @@ pubDate: date
 ├── README.md
 ├── strategy/          戦略文書（platform_strategy.md）
 ├── content/
-│   ├── backlogs/      記事バックログ（睡眠73本・男性40本・女性40本）
+│   ├── backlogs/      記事バックログ（睡眠72本・男性40本・女性40本）
 │   └── drafts/        原稿下書き（sleep/ male/ female/）
 ├── phase1_mvp/        LP設計・プラットフォーム比較・問診フォーム
 ├── phase2_crm/        CRM・フォローアップ・サブスク設計
