@@ -14,7 +14,7 @@ import time
 
 UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/126 Safari/537.36"
 BASE = "https://nm-kaigyo.nikkeihr.co.jp"
-WARDS = ["koto", "sumida", "arakawa", "adachi"]
+WARDS = ["koto", "sumida", "arakawa", "adachi", "edogawa"]
 STATIONS = ["東陽町", "南砂町", "南千住", "北千住", "曳舟", "東向島"]
 KEYS = ["物件タイプ", "募集科目", "所在地", "最寄駅", "現状", "所在階", "面積", "賃料", "月額賃料合計"]
 STOP = ["地図を見る", "建物構造", "敷金/保証金", "礼金", "共益費／管理費", "契約期間", "償却／更新料", "地図", "問い合わせ"]
