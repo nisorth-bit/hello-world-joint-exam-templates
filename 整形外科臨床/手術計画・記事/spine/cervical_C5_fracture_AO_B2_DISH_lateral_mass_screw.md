@@ -105,11 +105,44 @@ DISHの強直脊椎は可動性がすでに失われているため、固定を�
 
 | 項目 | 外側塊スクリュー（LMS） | 頚椎椎弓根スクリュー（CPS） |
 |---|---|---|
-| 刺入点・方向 | Magerl：外側塊中心の内上方1mm、外側20–25°・頭側30–40°／An：中心の1mm内側、外側30°・頭側15°[^5] | 外側塊外側縁寄り、内側25–45°（C7は25–30°程度） |
+| 刺入点・方向 | Roy-Camille／Magerl／An法（下記「外側塊スクリューの刺入法」参照） | 外側塊外側縁寄り、内側25–45°（C7は25–30°程度） |
 | 長さ目安 | 12–16mm（単皮質〜双皮質） | 20–24mm |
 | 利点 | 安全・簡便（椎骨動脈から離れる） | 引き抜き強度が高い |
 | 欠点 | 把持力はCPSに劣る、C7で不利 | 椎骨動脈・神経根損傷リスク[^6] |
 | 本症例での使用 | C3–C6 | C7（・T1） |
+
+### 外側塊スクリューの刺入法（Roy-Camille・Magerl・An）
+
+**共通の基準点**：外側塊を背側から見て、内側＝椎弓板と外側塊の境界のくぼみ、外側＝外側塊外側縁、頭尾側＝上下の椎間関節で囲まれた四角形の**中心**。
+
+**前方の危険構造**：外側塊の前方内側に**椎骨動脈**（横突孔）、前方外側に**神経根**（椎間孔から外へ出る）→ ねじは**必ず外側に向ける**。
+
+| 項目 | Roy-Camille法[^12] | Magerl法[^8] | An法[^5] |
+|---|---|---|---|
+| 刺入点 | 外側塊の**中心** | 中心の**内側1–2mm・頭側1–2mm** | 中心の**内側1mm** |
+| 外側への傾き | **10°** | **20–25°** | **30°** |
+| 頭側への傾き | **0°**（背側皮質に垂直） | **椎間関節面と平行**（約30–40°） | **15°** |
+| ねじの長さ目安 | 10–14mm（最短） | 14–18mm（最長） | 12–16mm |
+| 引き抜き強度 | 低い | 高い | 中間 |
+| 椎骨動脈 | 外側10°のみで余裕が小さい | 安全 | 最も安全 |
+| 神経根 | 当たりにくい[^11] | 両皮質固定で当たりやすい（95%）[^9] | 当たりにくい（60%）[^9] |
+| 尾側椎間関節への刺入 | **入りやすい**（特にC5–C6）[^10] | 入りにくい[^11] | やや入りやすい |
+| 透視での確認 | 側面で椎間関節に垂直 | 側面で椎間関節に平行 | 側面で頭側15° |
+
+**各法の要点**
+
+- **Roy-Camille法**：もともとプレート（ねじ穴の間隔13mm）の固定用に作られた方法。刺入点が中心で角度も単純なため再現しやすいが、ねじが短く固定力が劣る。下位頚椎（C5–C6）ほど外側塊の高さに対して厚みが小さく、頭側0°のねじが尾側の椎間関節を貫きやすい[^10]。外側10°しか向けないため、内側に振れると椎骨動脈に近づく。
+- **Magerl法**：内側上方の刺入点から外側上方へ長く斜めに通すため、ねじが長く固定力が最も高い。頭側への角度は棘突起に器具が当たって不足しがちで、側面透視で椎間関節面と平行かを確認する。両皮質固定ではねじ先が神経根・後枝の近くに出る[^9]。
+- **An法**：神経根の出口を避ける方向として解剖学的研究から作られた方法[^5]。外側30°で椎骨動脈から最も遠く、頭側15°と浅いので棘突起に当たりにくい。頭側の傾きが浅い分、尾側の椎間関節面に近づく。
+- 比較研究では、経験を積むと3法の誤刺入率の差は小さくなる（学習曲線あり）[^11]。
+
+**本症例（C3–C6）での使い分け**
+
+1. **基本はMagerl法**：DISHの長いてこに対抗するには長く固定力の高いねじが有利。前方皮質は貫かず、透視で深さを確認して長さを決める
+2. **An法**：棘突起に器具が当たって頭側の角度がとれない場合、術前CTで外側塊が小さく神経根との距離が近い場合
+3. **Roy-Camille法**：本症例では第一選択としない（固定力が劣り、C5–C6で椎間関節を貫きやすい）。外側塊が小さく他法の角度がとれない場合の代替
+4. どの方法でもドリルストッパーをつけて14mmから掘り始め、側面透視で深さ・角度を確認する
+5. **C7**は外側塊が薄く3法とも不利 → 椎弓根スクリュー
 
 ---
 
@@ -158,7 +191,7 @@ DISHの強直脊椎は可動性がすでに失われているため、固定を�
 ### Step 4：スクリュー刺入
 
 1. 刺入点をバーでマーキング
-2. 外側塊スクリュー（C3・C4・(C5)・C6）：Magerl or An法でドリル（ドリルストッパー使用、初回14mm）
+2. 外側塊スクリュー（C3・C4・(C5)・C6）：Magerl法（条件によりAn法）でドリル（ドリルストッパー使用、初回14mm）
 3. C7（・T1）：椎弓根スクリュー、透視側面・正面で確認
 4. 透視でスクリュー位置・長さを確認
 
@@ -239,3 +272,13 @@ C5骨折（AO Spine B2：後方の靭帯・関節包の損傷を伴う不安定�
 [^6]: Abumi K, Shono Y, Ito M, et al. Complications of pedicle screw fixation in reconstructive surgery of the cervical spine. Spine (Phila Pa 1976). 2000;25(8):962-9. PMID: 10767809. https://pubmed.ncbi.nlm.nih.gov/10767809/
 
 [^7]: Heller JG, Silcox DH 3rd, Sutterlin CE 3rd. Complications of posterior cervical plating. Spine (Phila Pa 1976). 1995;20(22):2442-8. PMID: 8578396. https://pubmed.ncbi.nlm.nih.gov/8578396/
+
+[^8]: Jeanneret B, Magerl F, Ward EH, Ward JC. Posterior stabilization of the cervical spine with hook plates. Spine (Phila Pa 1976). 1991;16(3 Suppl):S56-63. PMID: 2028342. https://pubmed.ncbi.nlm.nih.gov/2028342/
+
+[^9]: Xu R, Haman SP, Ebraheim NA, Yeasting RA. The anatomic relation of lateral mass screws to the spinal nerves. A comparison of the Magerl, Anderson, and An techniques. Spine (Phila Pa 1976). 1999;24(19):2057-61. PMID: 10528384. https://pubmed.ncbi.nlm.nih.gov/10528384/
+
+[^10]: Barrey C, Mertens P, Jund J, et al. Quantitative anatomic evaluation of cervical lateral mass fixation with a comparison of the Roy-Camille and the Magerl screw techniques. Spine (Phila Pa 1976). 2005;30(6):E140-7. PMID: 15770166. https://pubmed.ncbi.nlm.nih.gov/15770166/
+
+[^11]: Heller JG, Carlson GD, Abitbol JJ, Garfin SR. Anatomic comparison of the Roy-Camille and Magerl techniques for screw placement in the lower cervical spine. Spine (Phila Pa 1976). 1991;16(10 Suppl):S552-7. PMID: 1801271. https://pubmed.ncbi.nlm.nih.gov/1801271/
+
+[^12]: Roy-Camille R, Saillant G, Mazel C. Internal fixation of the unstable cervical spine by a posterior osteosynthesis with plates and screws. In: Cervical Spine Research Society, ed. The Cervical Spine. 2nd ed. Philadelphia: Lippincott; 1989:390-403.（書籍章のためPMIDなし）
