@@ -211,7 +211,7 @@
 
 ## 参考文献
 
-[^1]: Essex-Lopresti P. The mechanism, reduction technique, and results in fractures of the os calcis. Br J Surg. 1952;39(157):395-419. PMID: 14935316. https://pubmed.ncbi.nlm.nih.gov/14935316/
+[^1]: Essex-Lopresti P. The mechanism, reduction technique, and results in fractures of the os calcis. Br J Surg. 1952;39(157):395-419. PMID: 14925322. https://pubmed.ncbi.nlm.nih.gov/14925322/
 
 [^2]: Dhillon MS, Bali K, Prabhakar S. Controversies in calcaneus fracture management: a systematic review of the literature. Musculoskelet Surg. 2011;95(3):171-181. PMID: 21445667. https://pubmed.ncbi.nlm.nih.gov/21445667/
 
