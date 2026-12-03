@@ -1,5 +1,7 @@
 # 変形性股関節症 THA OCM Approach 手術計画・記録
 
+> 補足知識（術前X線評価・角度定義・G7/Avenir製品知識・試験整復の判断）は [THA手術特集：補足知識](hip_THA_OCM_G7_Avenir_supplementary_notes.md) を参照。
+
 ---
 
 ## 術式名
