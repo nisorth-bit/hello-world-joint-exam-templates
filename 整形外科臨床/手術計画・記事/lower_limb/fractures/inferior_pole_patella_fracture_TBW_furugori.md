@@ -152,8 +152,8 @@
 
 ## 参考文献
 
-[^1]: Bostrom A. Fracture of the patella. A study of 422 patellar fractures. Acta Orthop Scand Suppl. 1972;143:1-80. https://pubmed.ncbi.nlm.nih.gov/4675952/
+[^1]: Bostrom A. Fracture of the patella. A study of 422 patellar fractures. Acta Orthop Scand Suppl. 1972;143:1-80. PMID: 4516496. https://pubmed.ncbi.nlm.nih.gov/4516496/
 
 [^2]: Thelen S, et al. Treatment of patella fractures with a fixed-angle patella plate: a pilot study. Int Orthop. 2012;36(11):2255-60. https://pubmed.ncbi.nlm.nih.gov/22911104/
 
-[^3]: Gwinner C, et al. Current concepts review: Fractures of the patella. GMS Interdiscip Plast Reconstr Surg DGPW. 2016;5:Doc01. https://pmc.ncbi.nlm.nih.gov/articles/PMC4812483/
+[^3]: Gwinner C, et al. Current concepts review: Fractures of the patella. GMS Interdiscip Plast Reconstr Surg DGPW. 2016;5:Doc01. PMID: 26816667. https://pmc.ncbi.nlm.nih.gov/articles/PMC4717300/
