@@ -2,7 +2,7 @@
 
 ## Tension Band Wiring（TBW）— φ2.0 K-wire 2本＋φ1.25軟鋼線
 
-> 関連記事：[膝蓋骨下極骨折 TBW — 古郡式](inferior_pole_patella_fracture_TBW_furugori.md)（体位・KW近位端J字処理・2点締結の詳細はこちら）
+> 関連記事：[膝蓋骨下極骨折 TBW — 古郡式](inferior_pole_patella_fracture_TBW_furugori.md)（体位・KW近位端J字処理・2点締結の詳細はこちら）／[膝蓋骨骨折（第3骨片あり）TBW](patella_fracture_third_fragment_TBW_K_wire_soft_steel_wire.md)（第3骨片の追加固定・J字埋没の手順・KW端処理のエビデンス）
 
 ---
 

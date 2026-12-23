@@ -1,6 +1,8 @@
 # 膝蓋骨下極骨折 手術計画・記録
 ## Tension Band Wiring（TBW）— 古郡式
 
+> 関連記事：[右膝蓋骨骨折 TBW（37歳男性）](right_patella_fracture_TBW_K_wire_soft_steel_wire.md)／[膝蓋骨骨折（第3骨片あり）TBW](patella_fracture_third_fragment_TBW_K_wire_soft_steel_wire.md)
+
 ---
 
 ## サマリー
