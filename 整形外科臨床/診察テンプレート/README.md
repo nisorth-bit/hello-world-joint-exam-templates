@@ -9,6 +9,7 @@
 |---------|------|
 | `cervical_spine.md` | 頸椎（神経根症・脊髄症） |
 | `thoracic_spine.md` | 胸椎（圧迫骨折・側弯・脊髄症） |
+| `adolescent_idiopathic_scoliosis.md` | 思春期特発性側弯症（学校検診・二次精査・装具外来） |
 | `lumbar_spine.md` | 腰椎（ヘルニア・狭窄症・馬尾） |
 | `shoulder.md` | 肩（腱板・拘縮・不安定性） |
 | `elbow.md` | 肘（上顆炎・肘部管・UCL） |
